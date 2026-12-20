@@ -1,4 +1,9 @@
+
+
+
 # Manual Pulse-Code Programmer (MPCP) v2.1 🚀
+
+https://github.com/user-attachments/assets/2c3677e0-a476-4c54-915b-addaad29db16
 
 ### 📱 Project Hardware & MVP
 ![MPCP Device](MPCP_Project.jpeg)
